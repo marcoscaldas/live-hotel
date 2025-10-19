@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Hotel Virtual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1> Sistema de Hospedagem</h1>
+
+    <section class="form">
+      <input type="text" id="nome" placeholder="Nome do hóspede" />
+      <input type="number" id="diarias" placeholder="Número de diárias" />
+      <select id="tipo">
+        <option value="Luxo">Luxo</option>
+        <option value="Standard">Standard</option>
+        <option value="Econômico">Econômico</option>
+      </select>
+      <button onclick="cadastrar()">Cadastrar</button>
+      <!-- botão que chama listar -->
+      <button id="btn-listar" onclick="listar()">Listar Hóspedes</button>
+    </section>
+
+    <section id="lista">
+      <p id="mensagem-inicial">Clique em "Listar Hóspedes" para carregar os registros.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
